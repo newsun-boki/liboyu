@@ -26,8 +26,11 @@ Details are in my [CV]({{ "/cv/" | relative_url }}).
     alt='Boyu Li'>
 </picture>
 
-{:.no-list}
-* <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+<ul class="no-list profile-links">
+  <li><a href="mailto:{{ site.email }}"><i class="far fa-envelope" aria-hidden="true"></i>{{ site.email }}</a></li>
+  <li><a href="https://scholar.google.com/citations?user=yBSPHgsAAAAJ&amp;hl=zh-CN"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a></li>
+  <li><a href="https://hk.linkedin.com/in/boyu-li-9aab29275"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+</ul>
 </div>
 
 </div>
