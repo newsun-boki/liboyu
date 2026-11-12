@@ -36,6 +36,26 @@ Details are in my [CV]({{ "/cv/" | relative_url }}).
 
 
 
+## Latest News
+
+<div class="news" role="region" aria-labelledby="latest-news" tabindex="0" markdown="1">
+<table>
+<tbody>
+{% for news in site.data.news %}
+  {% include news.html travel=news %}
+{% endfor %}
+</tbody>
+</table>
+</div>
+
+## Experience
+
+<div class="experience-list">
+  {% for experience in site.data.experience %}
+    {% include experience.html experience=experience %}
+  {% endfor %}
+</div>
+
 ## Featured Publications
 
 <!-- style 1: with border -->
@@ -57,19 +77,6 @@ Details are in my [CV]({{ "/cv/" | relative_url }}).
 </a>
 
 <div class="news-travel" markdown="1">
-
-
-## Latest News
-
-<div class="news" markdown="1">
-<table>
-<tbody>
-{% for news in site.data.news limit:10 %}
-  {% include news.html travel=news %}
-{% endfor %}
-</tbody>
-</table>
-</div>
 
 ## Featured <a href="{{ "/projects/" | relative_url }}">Projects</a>
 
@@ -104,12 +111,4 @@ Details are in my [CV]({{ "/cv/" | relative_url }}).
 
 <!-- </div> -->
 
-</div>
-
-## Experience
-
-<div class="experience-list">
-  {% for experience in site.data.experience %}
-    {% include experience.html experience=experience %}
-  {% endfor %}
 </div>
