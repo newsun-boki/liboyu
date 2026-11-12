@@ -54,6 +54,23 @@ If the current template meets all your needs, what you need to do to create your
 1. Change my personal information to your information. They are mainly in the following files: `_config.yml`, `index.md`, `_includes/footer.html`, `_includes/head.html`, and `cv.html`.
 2. Modify or update files in `_data/` and add assets to `assets/`.
 
+### Publication order
+Add each publication in `_publications/` with a `year` and an `added_at` timestamp:
+
+```yaml
+year: 2026
+added_at: "2026-11-12T05:04:08.408Z"
+```
+
+Both the homepage and Publications page show newer years first, then newer
+`added_at` values within each year. Use a quoted UTC ISO timestamp with
+milliseconds (`YYYY-MM-DDTHH:MM:SS.sssZ`) for every new entry. To generate one,
+run `node -p 'new Date().toISOString()'`. Keep it unchanged when editing an
+existing publication; replace it when copying an entry to add a different paper.
+Existing entries were backfilled from their first Git addition, following
+renames but not copied templates. Entries added in the same commit share a
+timestamp because their original within-commit order is unknown.
+
 ### How to modify the template
 You can modify the template to meet your needs.
 - Change layouts or styles: go to the `_layouts/` and `_sass/` folder.

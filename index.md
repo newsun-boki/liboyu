@@ -40,11 +40,14 @@ Details are in my [CV]({{ "/cv/" | relative_url }}).
 
 <!-- style 1: with border -->
 <div class="pubs">
-  {% assign sorted_publications = site.publications | sort: 'year' | reverse %}
-  {% for pub in sorted_publications %}
-    {% if pub.highlight%}
-      {% include publication.html pub=pub %}
-    {% endif %}
+  {% assign pubyears = site.publications | group_by: 'year' | sort: 'name' | reverse %}
+  {% for year in pubyears %}
+    {% assign sorted_publications = year.items | sort: 'added_at' | reverse %}
+    {% for pub in sorted_publications %}
+      {% if pub.highlight %}
+        {% include publication.html pub=pub %}
+      {% endif %}
+    {% endfor %}
   {% endfor %}
 </div>
 
