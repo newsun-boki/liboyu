@@ -1,6 +1,16 @@
 <div class="project">
   <span class="title">{{ project.title }}</span>
-  {% if project.url || project.code || project.article %}
+  {% if project.previews %}
+    <div class="preview-image">
+      <div class="project-previews">
+        {% for preview in project.previews %}
+          <a href="{{ preview.url }}" title="{{ preview.title }}">
+            <img src="{{ '/assets/project/' | append: preview.image | relative_url }}" alt="{{ preview.title }}">
+          </a>
+        {% endfor %}
+      </div>
+    </div>
+  {% elsif project.url || project.code || project.article %}
     <a href="{{ project.url || project.code || project.article }}" class="preview-image" style="background-image: url('{{ "/assets/project/" | append: project.image | relative_url }}')"></a>
     {%elsif project.doi %}
     <a href="https://doi.org/{{ project.doi }}" class="preview-image" style="background-image: url('{{ "/assets/project/" | append: project.image | relative_url }}')"></a>
@@ -13,7 +23,7 @@
   <div class="spacer"></div>
   <div class="links">
     {% if project.article %}
-      <a href="{{ project.article }}"><i class="fas fa-newspaper"></i> Post</a>
+      <a href="{{ project.article }}"><i class="fas fa-newspaper"></i> {{ project.article_label | default: 'Post' }}</a>
     {% endif %}
     {% if project.demo %}
       <a href="{{ project.demo }}"><i class="fas fa-play"></i> Demo</a>

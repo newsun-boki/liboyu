@@ -1,14 +1,15 @@
-- title: Project Scene Sweep
-  url: https://labs.adobe.com/sneaks/scene-sweep
-  image: adobe-scene-sweep.jpg
-  description: "**Adobe MAX Sneaks 2026.** Scene-aware generative video editing across multiple shots, with contributions from CraftTrace."
+- title: Adobe MAX Sneaks 2026
+  previews:
+    - title: Project Scene Sweep
+      url: https://labs.adobe.com/sneaks/scene-sweep
+      image: adobe-scene-sweep.jpg
+    - title: Project Live Set
+      url: https://labs.adobe.com/sneaks/live-set
+      image: adobe-live-set.jpg
+  description: "At Adobe Research, I led CraftTrace and StreamStudio. CraftTrace contributed to Project Scene Sweep, and StreamStudio informed the interface for Project Live Set."
+  article: https://amc.hkust.edu.hk/news/amc-phd-student-boyu-li-contributes-ai-video-research-adobe-research
+  article_label: HKUST AMC
   highlight: 1
-
-- title: Project Live Set
-  url: https://labs.adobe.com/sneaks/live-set
-  image: adobe-live-set.jpg
-  description: "**Adobe MAX Sneaks 2026.** Interactive streaming video generation, with UI contributions from StreamStudio."
-  highlight: 2
 
 - title: Robomaster Model Art
   video: https://www.bilibili.com/video/BV1V44y1W73m

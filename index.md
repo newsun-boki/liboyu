@@ -12,6 +12,8 @@ class: home
 I am a Ph.D. student in the [Division of Arts and Machine Creativity](https://amc.hkust.edu.hk/) at [the Hong Kong University of Science and Technology](https://hkust.edu.hk/), supervised by [Prof. Hongbo Fu](https://hongbofu.people.ust.hk/), co-supervised by [Prof. Zeyu Wang](https://cislab.hkust-gz.edu.cn/members/zeyu-wang/). Prior to this, I was a master student at [CISLab](https://cislab.hkust-gz.edu.cn/)
 in the [Computational Media and Arts Thrust](http://cma.hkust-gz.edu.cn/) at HKUST (Guangzhou), where I worked under the supervision of [Prof. Zeyu Wang](https://cislab.hkust-gz.edu.cn/members/zeyu-wang/), co-supervised by [Prof. Huamin Qu](http://huamin.org/). I obtained my bachelor’s degree in Automation from [Xi’an Jiaotong University](https://www.xjtu.edu.cn/?mobile) in 2023.
 
+I’m currently interning at Tencent through Project Up (青云计划). I previously worked as a research intern at Adobe Research and Vivo.
+
 My main research interests lie at the intersection of Computer Vision, Human–Computer Interaction (HCI), and Computer Graphics, focusing on creativity support tools powered by Generative AI and 3D interaction in AR/VR environments. I am particularly interested in animation creation and 3D authoring systems that enhance human creativity and expressiveness.
 My works have been published in top-tier HCI and graphics venues, including ACM UIST, IEEE VR, ACM CSCW, IEEE TVCG, ACM CHI, and SIGGRAPH Asia. I also serve as a reviewer for major conferences such as CHI, IEEE VR, and CSCW, and as a Program Committee member for IUI, CHI.
 
@@ -54,7 +56,7 @@ Details are in my [CV]({{ "/cv/" | relative_url }}).
 ## Experience
 
 <div class="experience-list">
-  {% for experience in site.data.experience %}
+  {% for experience in site.data.experience reversed %}
     {% include experience.html experience=experience %}
   {% endfor %}
 </div>

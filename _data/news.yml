@@ -1,3 +1,11 @@
+- message: I’m interning at Tencent through Project Up (青云计划).
+  date: 2026-12-14
+  logo: tencent.png
+  logo_alt: Tencent logo
+- message: "[HKUST AMC featured my work](https://amc.hkust.edu.hk/news/amc-phd-student-boyu-li-contributes-ai-video-research-adobe-research) on CraftTrace and StreamStudio at Adobe Research and their contributions to Adobe MAX Sneaks 2026."
+  date: 2026-12-11
+  logo: hkust.svg
+  logo_alt: HKUST logo
 - message: I started my research internship at Adobe.
   date: 2026-07-01
   logo: adobe.svg
